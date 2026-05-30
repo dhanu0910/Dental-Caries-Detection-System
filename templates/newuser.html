@@ -1,0 +1,122 @@
+{% extends 'commonheader.html'  %}
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+  
+</head>
+
+<body class="contact-page">
+
+  <main class="main">
+{% block content %}
+<script type="text/javascript">
+        function isNumber(evt) {
+            evt = (evt) ? evt : window.event;
+            var charCode = (evt.which) ? evt.which : evt.keyCode;
+            if (charCode > 31 && (charCode < 48 || charCode > 57)) {
+                alert("Please enter only numbers");
+                return false;
+            }
+            return true;
+        }
+        function isLetters(e, t) {
+            if (window.event) {
+                var charCode = window.event.keyCode;
+            }
+            else if (e) {
+                var charCode = e.which;
+            }
+            else { return true; }
+            if ((charCode > 64 && charCode < 91) || (charCode > 96 && charCode < 123))
+                return true;
+            else {
+                alert("Please enter only alphabets");
+                return false;
+            }
+        }
+    </script>
+
+    <!-- Page Title -->
+    <div class="page-title accent-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">New User</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="/index">Home</a></li>
+            <li class="current">New User</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <div class="container" data-aos="fade">
+
+        <div class="row gy-5 gx-lg-5">
+          
+          <div class="col-lg-8">
+            <br><br>
+            {{msg}}
+            <form action="/newuser" method="post" role="form">
+              <div class="row"> 
+                <div class="col-md-6 form-group">
+                  <input type="text" name="fname" class="form-control" id="fname" placeholder="First Name" required=""
+                  onkeypress="return isLetters(event,this);" maxlength="15"
+                  pattern="^[a-zA-Z\s]*$" title="Only letters and spaces are allowed">
+                </div>
+                <div class="col-md-6 form-group">
+                  <input type="text" name="fname" class="form-control" id="lname" placeholder="Last Name" required=""
+                  onkeypress="return isLetters(event,this);" maxlength="15"
+                  pattern="^[a-zA-Z\s]*$" title="Only letters and spaces are allowed">
+                </div>
+              </div>
+              <div class="row mt-3"> 
+                <div class="col-md-6 form-group mt-3 mt-md-0">
+                  <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required="">
+                </div>
+                <div class="col-md-6 form-group mt-3 mt-md-0">
+                  <input type="text" class="form-control" name="phnum" id="phnum" placeholder="Phone Number" required=""
+                  onkeypress="return isNumber(event,this);" maxlength="10"
+                  pattern="[6789][0-9]{9}" title="Phone Number should starts from 6,7,8,9 & should be 10 digits">
+                </div>
+              </div>
+              <div class="row mt-3"> 
+                <div class="col-md-6 form-group mt-3 mt-md-0">
+                  <input type="text" class="form-control" name="uname" id="uname" placeholder="Login Name" required="">
+                </div>
+                <div class="col-md-6 form-group mt-3 mt-md-0">
+                  <input type="password" class="form-control" name="pwd" id="pwd" placeholder="Password" required="">
+                </div>
+              </div>
+              
+              <div class="form-group mt-3">
+                <textarea class="form-control" name="address" placeholder="Address" required=""></textarea>
+              </div>
+              <div class="text-center mt-3"><button type="submit">New User</button></div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+{% endblock %}
+  </main>
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+</body>
+
+</html>

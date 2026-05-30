@@ -1,0 +1,90 @@
+{% extends 'userheader.html'  %}
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+</head>
+
+<body class="index-page">
+
+  <main class="main">
+{% block content %}
+  <style type="text/css">
+		table, tr, td, th{
+		border:1px solid black;
+		border-collapse:collapse;
+		text-align:center;
+		font-size:18px;
+		}
+		table{
+		width:100%;
+		}
+		th,td{
+		height:50px;
+		}
+	</style>
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+
+        <div class="row position-relative">
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="inner-title">User View Profile Page</h2>
+            <div class="our-story">
+              <p>
+                <table>
+                <tr>
+                    <th>Customer Id</th>
+                    <td>{{data.id}}</td>
+                </tr>
+                <tr>
+                    <th>First Name</th>
+                    <td>{{data.FirstName}}</td>
+                </tr>
+                <tr>
+                    <th>Last Name</th>
+                    <td>{{data.LastName}}</td>
+                </tr>
+                <tr>
+                    <th>User Name</th>
+                    <td>{{data.UserName}}</td>
+                </tr>
+                <tr>
+                    <th>Phone Number</th>
+                    <td>{{data.PhoneNumber}}</td>
+                </tr>
+                <tr>
+                    <th>Email Id</th>
+                    <td>{{data.EmailId}}</td>
+                </tr>
+                <tr>
+                    <th>Address</th>
+                    <td>{{data.Address}}</td>
+                </tr>
+            </table>
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+{% endblock %}
+  </main>
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+</body>
+
+</html>

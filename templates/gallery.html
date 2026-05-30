@@ -1,0 +1,111 @@
+{% extends 'commonheader.html'  %}
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+</head>
+
+<body class="index-page">
+
+  <main class="main">
+{% block content %}
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Gallery</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Ue5mH-eYC6zI-3FAfVBwjz2RZHJXrMXXi7bt2zRlgbNliK9O7WK_OwymhzyztruurHs&usqp=CAU" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Ue5mH-eYC6zI-3FAfVBwjz2RZHJXrMXXi7bt2zRlgbNliK9O7WK_OwymhzyztruurHs&usqp=CAU" title="App 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="https://bluequilldental.com/wp-content/uploads/pearl-ai-edmonton-1.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <a href="https://bluequilldental.com/wp-content/uploads/pearl-ai-edmonton-1.jpg" title="Product 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGIOB94MpmKKyYb6NI-CAtwfpQehQjTXpuuweSk_CdviDs8Zt4rjwRon2XDsm0xNIvyok&usqp=CAU" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGIOB94MpmKKyYb6NI-CAtwfpQehQjTXpuuweSk_CdviDs8Zt4rjwRon2XDsm0xNIvyok&usqp=CAU" title="Branding 1" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11282-024-00741-x/MediaObjects/11282_2024_741_Fig4_HTML.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <a href="https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11282-024-00741-x/MediaObjects/11282_2024_741_Fig4_HTML.jpg" title="App 2" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11282-018-0354-8/MediaObjects/11282_2018_354_Fig1_HTML.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <a href="https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11282-018-0354-8/MediaObjects/11282_2018_354_Fig1_HTML.jpg" title="Product 2" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs12903-024-04847-w/MediaObjects/12903_2024_4847_Fig1_HTML.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <a href="https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs12903-024-04847-w/MediaObjects/12903_2024_4847_Fig1_HTML.png" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41746-023-00944-2/MediaObjects/41746_2023_944_Fig2_HTML.png" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <a href="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41746-023-00944-2/MediaObjects/41746_2023_944_Fig2_HTML.png" title="App 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6R1Y9HleNa-7PGtk4DHBK3Sq9rHzhYIWRBWMP8rmnS2CpzY7DghLtIbBp9S9PXu4G_Aw&usqp=CAU" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6R1Y9HleNa-7PGtk4DHBK3Sq9rHzhYIWRBWMP8rmnS2CpzY7DghLtIbBp9S9PXu4G_Aw&usqp=CAU" title="Product 3" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="https://journals.sagepub.com/cms/10.1177/00220345211032524/asset/d00cebdf-d9fc-4cda-a4bd-b10990944325/assets/images/large/10.1177_00220345211032524-fig2.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <a href="https://journals.sagepub.com/cms/10.1177/00220345211032524/asset/d00cebdf-d9fc-4cda-a4bd-b10990944325/assets/images/large/10.1177_00220345211032524-fig2.jpg" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+{% endblock %}
+  </main>
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+</body>
+
+</html>
